@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    
+   <h1>Entrar no sistema</h1>
+
+   <from action="/auth/login" method="post">
+        Email: <input type="email" name="email"required>
+        <br><br>
+        Senha: <input type="password" name="senha">
+        <br><br>
+        <button type="submit">Entrar</button>
+   </from>
+
+    <p>Não tem conta?<a href="/auth/cadastro">Cadastra-se</a></p>
+
+
+
+
+
+</body>
+</html>
