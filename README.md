@@ -11,3 +11,14 @@ python -m alembic init migrations
 ```
 # editar o arquivo alembic init - na linha 89: 
 sqlalchemy.url =
+
+
+# Gerar a migration
+no terminal:
+```bash
+python -m alembic revisin --autogenerate -m "Criar tabela usuarios"
+```
+# Aplicar a migration no banco 
+```bash
+python -m alembic upgrade head 
+```
